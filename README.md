@@ -42,6 +42,6 @@ The insights from this analysis will support data-driven marketing recommendatio
 ---
 
 ## 💡 Key Findings & Recommendations
-* **Finding 1:** [Ej. Casual riders take longer trips on average and peak on weekends, indicating leisure use...]
-* **Finding 2:** [Ej. Annual members show sharp peaks during weekday commuting hours (8 AM and 5 PM)...]
-* **Recommendation:** [Ej. Introduce a seasonal weekend-to-annual upgrade pass during spring/summer...]
+* **Finding 1:** Casual riders take longer trips on average and peak on weekends.
+* **Finding 2:** Annual members show sharp peaks during weekday commuting hours (8 AM and 5 PM).
+* **Recommendation:** Introduce a seasonal weekend-to-annual upgrade pass during spring/summer.
