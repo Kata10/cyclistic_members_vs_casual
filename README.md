@@ -1,8 +1,6 @@
 # 🚲 Cyclistic Bike-Share Case Study
 
-![Python](https://shields.io)
-![Jupyter Notebook](https://shields.io)
-![Pandas](https://shields.io)
+**Tools & Technologies:** Python | Jupyter Notebook | Pandas | Matplotlib / Seaborn
 
 ## 📌 Introduction & Background
 **Cyclistic** is a bike-share program in Chicago featuring a fleet of classic and electric bikes that can be unlocked at one station and returned to any other station in the system. Customers are divided into two segments:
